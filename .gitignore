@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# UltraDomain data (downloaded via grawpy/data/ultradomain.py)
+grawpy/data/ultradomain/
